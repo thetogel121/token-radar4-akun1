@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signal Ledger — pre-token protocols ranked by implied value</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="mark"></span> SIGNAL&nbsp;LEDGER</div>
+  <nav class="tabs" aria-label="Views">
+    <button data-view="board" class="tab active">Board</button>
+    <button data-view="early" class="tab">Early finds</button>
+    <button data-view="live" class="tab">Already live</button>
+    <button data-view="method" class="tab">Model</button>
+  </nav>
+  <div class="asof" id="asof"></div>
+</header>
+<main id="app" aria-busy="true"></main>
+<footer class="foot">Snapshot figures only — every number on this page is derived in code from the sealed DefiLlama snapshot. A protocol “records no token” in that snapshot; that is not proof none exists. Implied value is this board's claim, not a promise.</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
